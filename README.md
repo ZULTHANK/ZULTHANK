@@ -1,5 +1,40 @@
 # 💫 About Me:
-Full-Stack Developer crafting clean interfaces and dependable back-end systems | Java • Python • C++ • JavaScript • SQL
+<div align="center">
+  <h1>Hi, I’m ZULTHANK 👋</h1>
+  <p><strong>Software Developer · Full‑Stack & Backend</strong></p>
+  <p>Building practical, reliable software with clean interfaces and dependable back ends.</p>
+  <p>
+    <a href="https://github.com/ZULTHANK">GitHub</a>
+  </p>
+</div>
+
+---
+
+## What I work on
+
+I enjoy taking ideas from a clear interface all the way through to the logic and data behind it. I care about readable code, useful details, and solutions that work reliably.
+
+- **Languages:** Java · Python · C++ · JavaScript · SQL
+- **Interests:** Full‑stack development · backend systems · databases
+- **Approach:** Keep it practical, make it dependable, and keep learning
+
+## Tools I use
+
+`Java` `Python` `C++` `JavaScript` `SQL` `HTML` `CSS`
+
+## A little more
+
+I’m a software developer building hands-on projects and sharpening my craft one problem at a time. I’m especially interested in turning real needs into simple, maintainable software.
+
+## Find me
+
+- GitHub: [@ZULTHANK](https://github.com/ZULTHANK)
+
+---
+
+<div align="center">
+  <sub>Thanks for stopping by — feel free to explore my repositories.</sub>
+</div>
 
 
 # 💻 Tech Stack:
